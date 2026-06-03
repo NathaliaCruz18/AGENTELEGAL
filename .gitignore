@@ -1,0 +1,12 @@
+@"
+node_modules
+dist
+build
+.next
+coverage
+.env
+.env.local
+*.log
+.vscode
+.cursor
+"@ | Out-File -Encoding utf8 .gitignore
